@@ -1,3 +1,9 @@
 localchatbot.py
 improve.txt
-venv
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
